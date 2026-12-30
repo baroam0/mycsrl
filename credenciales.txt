@@ -1,3 +1,8 @@
+--
+Linux
+mycsrl Manzana5
+--
+
 admin Manzana5
 jgaleano Mandarina5
 cledesma Naranja5
